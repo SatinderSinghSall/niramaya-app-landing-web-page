@@ -4,6 +4,7 @@ import ContactHero from "@/components/information/ContactHero";
 import ContactDetails from "@/components/information/ContactDetails";
 import ContactForm from "@/components/information/ContactForm";
 import { createMetadata } from "@/lib/seo";
+import MobileAppDownloadCTA from "@/components/product/MobileAppDownloadCTA";
 
 export const metadata: Metadata = createMetadata({
   title: "Contact Niramaya",
@@ -29,6 +30,11 @@ export default function ContactPage() {
           <ContactForm />
         </div>
       </section>
+
+      <MobileAppDownloadCTA
+        googlePlayUrl="YOUR_GOOGLE_PLAY_URL"
+        appStoreUrl="YOUR_APP_STORE_URL"
+      />
     </main>
   );
 }

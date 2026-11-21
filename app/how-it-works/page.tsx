@@ -6,6 +6,7 @@ import Personalization from "@/components/how-it-works/Personalization";
 import HowItWorksCTA from "@/components/how-it-works/HowItWorksCTA";
 
 import { createMetadata } from "@/lib/seo";
+import MobileAppDownloadCTA from "@/components/product/MobileAppDownloadCTA";
 
 export const metadata: Metadata = createMetadata({
   title: "How It Works | Niramaya",
@@ -31,6 +32,10 @@ export default function HowItWorksPage() {
       <HowItWorksHero />
       <Steps />
       <Personalization />
+      <MobileAppDownloadCTA
+        googlePlayUrl="YOUR_GOOGLE_PLAY_URL"
+        appStoreUrl="YOUR_APP_STORE_URL"
+      />
       <HowItWorksCTA />
     </main>
   );

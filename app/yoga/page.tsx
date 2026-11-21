@@ -7,6 +7,7 @@ import YogaExperience from "@/components/yoga/YogaExperience";
 import YogaCTA from "@/components/yoga/YogaCTA";
 
 import { createMetadata } from "@/lib/seo";
+import MobileAppDownloadCTA from "@/components/product/MobileAppDownloadCTA";
 
 export const metadata: Metadata = createMetadata({
   title: "Yoga | Niramaya",
@@ -30,6 +31,10 @@ export default function YogaPage() {
       <YogaOverview />
       <YogaCategories />
       <YogaExperience />
+      <MobileAppDownloadCTA
+        googlePlayUrl="YOUR_GOOGLE_PLAY_URL"
+        appStoreUrl="YOUR_APP_STORE_URL"
+      />
       <YogaCTA />
     </main>
   );

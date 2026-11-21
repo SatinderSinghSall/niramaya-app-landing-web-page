@@ -6,6 +6,7 @@ import AboutPrinciples from "@/components/information/AboutPrinciples";
 import AboutEcosystem from "@/components/information/AboutEcosystem";
 import AboutCTA from "@/components/information/AboutCTA";
 import { createMetadata } from "@/lib/seo";
+import MobileAppDownloadCTA from "@/components/product/MobileAppDownloadCTA";
 
 export const metadata: Metadata = createMetadata({
   title: "About Niramaya | Wellness & Wellbeing",
@@ -27,6 +28,10 @@ export default function AboutPage() {
       <AboutStory />
       <AboutPrinciples />
       <AboutEcosystem />
+      <MobileAppDownloadCTA
+        googlePlayUrl="YOUR_GOOGLE_PLAY_URL"
+        appStoreUrl="YOUR_APP_STORE_URL"
+      />
       <AboutCTA />
     </main>
   );

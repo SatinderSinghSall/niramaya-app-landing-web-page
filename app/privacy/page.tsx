@@ -6,6 +6,7 @@ import LegalSection from "@/components/legal/LegalSection";
 import LegalFooterCTA from "@/components/legal/LegalFooterCTA";
 import Container from "@/components/common/Container";
 import { createMetadata } from "@/lib/seo";
+import MobileAppDownloadCTA from "@/components/product/MobileAppDownloadCTA";
 
 const sections = [
   { id: "introduction", label: "Introduction" },
@@ -188,6 +189,11 @@ export default function PrivacyPage() {
       </section>
 
       <LegalFooterCTA />
+
+      <MobileAppDownloadCTA
+        googlePlayUrl="YOUR_GOOGLE_PLAY_URL"
+        appStoreUrl="YOUR_APP_STORE_URL"
+      />
     </main>
   );
 }

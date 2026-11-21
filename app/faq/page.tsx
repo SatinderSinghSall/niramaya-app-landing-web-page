@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import FAQHero from "@/components/information/FAQHero";
 import FAQList from "@/components/information/FAQList";
 import { createMetadata } from "@/lib/seo";
+import MobileAppDownloadCTA from "@/components/product/MobileAppDownloadCTA";
 
 export const metadata: Metadata = createMetadata({
   title: "FAQ | Niramaya",
@@ -22,6 +23,10 @@ export default function FAQPage() {
     <main>
       <FAQHero />
       <FAQList />
+      <MobileAppDownloadCTA
+        googlePlayUrl="YOUR_GOOGLE_PLAY_URL"
+        appStoreUrl="YOUR_APP_STORE_URL"
+      />
     </main>
   );
 }

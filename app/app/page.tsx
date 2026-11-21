@@ -8,6 +8,7 @@ import AppJourney from "@/components/product/AppJourney";
 import AppDownloadCTA from "@/components/product/AppDownloadCTA";
 
 import { createMetadata } from "@/lib/seo";
+import MobileAppDownloadCTA from "@/components/product/MobileAppDownloadCTA";
 
 export const metadata: Metadata = createMetadata({
   title: "The Niramaya App | Wellness in One Place",
@@ -34,6 +35,10 @@ export default function AppPage() {
       <AppScreens />
       <AppFeatures />
       <AppJourney />
+      <MobileAppDownloadCTA
+        googlePlayUrl="YOUR_GOOGLE_PLAY_URL"
+        appStoreUrl="YOUR_APP_STORE_URL"
+      />
       <AppDownloadCTA />
     </main>
   );

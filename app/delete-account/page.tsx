@@ -1,3 +1,4 @@
+import MobileAppDownloadCTA from "@/components/product/MobileAppDownloadCTA";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -784,6 +785,11 @@ export default function DeleteAccountPage() {
           </aside>
         </div>
       </section>
+
+      <MobileAppDownloadCTA
+        googlePlayUrl="YOUR_GOOGLE_PLAY_URL"
+        appStoreUrl="YOUR_APP_STORE_URL"
+      />
     </main>
   );
 }

@@ -5,6 +5,7 @@ import FeatureGrid from "@/components/features/FeatureGrid";
 import FeatureCTA from "@/components/features/FeatureCTA";
 
 import { createMetadata } from "@/lib/seo";
+import MobileAppDownloadCTA from "@/components/product/MobileAppDownloadCTA";
 
 export const metadata: Metadata = createMetadata({
   title: "Features | Niramaya",
@@ -28,6 +29,10 @@ export default function FeaturesPage() {
     <>
       <FeatureHero />
       <FeatureGrid />
+      <MobileAppDownloadCTA
+        googlePlayUrl="YOUR_GOOGLE_PLAY_URL"
+        appStoreUrl="YOUR_APP_STORE_URL"
+      />
       <FeatureCTA />
     </>
   );

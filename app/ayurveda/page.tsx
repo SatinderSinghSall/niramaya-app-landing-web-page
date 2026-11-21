@@ -7,6 +7,7 @@ import AyurvedaConsultation from "@/components/ayurveda/AyurvedaConsultation";
 import AyurvedaCTA from "@/components/ayurveda/AyurvedaCTA";
 
 import { createMetadata } from "@/lib/seo";
+import MobileAppDownloadCTA from "@/components/product/MobileAppDownloadCTA";
 
 export const metadata: Metadata = createMetadata({
   title: "Ayurveda | Niramaya",
@@ -30,6 +31,10 @@ export default function AyurvedaPage() {
       <AyurvedaOverview />
       <AyurvedaDiscovery />
       <AyurvedaConsultation />
+      <MobileAppDownloadCTA
+        googlePlayUrl="YOUR_GOOGLE_PLAY_URL"
+        appStoreUrl="YOUR_APP_STORE_URL"
+      />
       <AyurvedaCTA />
     </main>
   );

@@ -9,6 +9,8 @@ import GoalsProgressPreview from "@/components/home/GoalsProgressPreview";
 import AppPreview from "@/components/home/AppPreview";
 import FinalCTA from "@/components/home/FinalCTA";
 
+import MobileAppDownloadCTA from "@/components/product/MobileAppDownloadCTA";
+
 import LandingAppNotice from "@/components/home/LandingAppNotice";
 
 export default function HomePage() {
@@ -16,6 +18,10 @@ export default function HomePage() {
     <>
       <Hero />
       <IntroSection />
+      <MobileAppDownloadCTA
+        googlePlayUrl="YOUR_GOOGLE_PLAY_URL"
+        appStoreUrl="YOUR_APP_STORE_URL"
+      />
       <WhyNiramaya />
       <FeaturesPreview />
       <HowItWorksPreview />
@@ -23,6 +29,10 @@ export default function HomePage() {
       <YogaAyurvedaPreview />
       <GoalsProgressPreview />
       <AppPreview />
+      <MobileAppDownloadCTA
+        googlePlayUrl="YOUR_GOOGLE_PLAY_URL"
+        appStoreUrl="YOUR_APP_STORE_URL"
+      />
       <FinalCTA />
 
       <LandingAppNotice />

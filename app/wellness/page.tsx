@@ -7,6 +7,7 @@ import WellnessJourney from "@/components/wellness/WellnessJourney";
 import WellnessCTA from "@/components/wellness/WellnessCTA";
 
 import { createMetadata } from "@/lib/seo";
+import MobileAppDownloadCTA from "@/components/product/MobileAppDownloadCTA";
 
 export const metadata: Metadata = createMetadata({
   title: "Wellness | Niramaya",
@@ -30,6 +31,10 @@ export default function WellnessPage() {
       <WellnessOverview />
       <WellnessAreas />
       <WellnessJourney />
+      <MobileAppDownloadCTA
+        googlePlayUrl="YOUR_GOOGLE_PLAY_URL"
+        appStoreUrl="YOUR_APP_STORE_URL"
+      />
       <WellnessCTA />
     </main>
   );
