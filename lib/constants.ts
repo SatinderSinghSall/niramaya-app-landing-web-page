@@ -28,6 +28,10 @@ export const NAV_ITEMS = [
     label: "About",
     href: "/about",
   },
+  {
+    label: "Explore App",
+    href: "/app",
+  },
 ] as const;
 
 export const FOOTER_LINKS = {

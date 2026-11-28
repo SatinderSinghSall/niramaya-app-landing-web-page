@@ -198,7 +198,7 @@ export default function DisclaimerPage() {
       <LegalFooterCTA />
 
       <MobileAppDownloadCTA
-        googlePlayUrl="YOUR_GOOGLE_PLAY_URL"
+        googlePlayUrl="https://play.google.com/store/apps/details?id=com.satinder_singh_sall.niramaya&hl=en_IN"
         appStoreUrl="YOUR_APP_STORE_URL"
       />
     </main>

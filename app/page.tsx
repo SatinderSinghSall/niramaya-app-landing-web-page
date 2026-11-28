@@ -19,7 +19,7 @@ export default function HomePage() {
       <Hero />
       <IntroSection />
       <MobileAppDownloadCTA
-        googlePlayUrl="YOUR_GOOGLE_PLAY_URL"
+        googlePlayUrl="https://play.google.com/store/apps/details?id=com.satinder_singh_sall.niramaya&hl=en_IN"
         appStoreUrl="YOUR_APP_STORE_URL"
       />
       <WhyNiramaya />
@@ -30,7 +30,7 @@ export default function HomePage() {
       <GoalsProgressPreview />
       <AppPreview />
       <MobileAppDownloadCTA
-        googlePlayUrl="YOUR_GOOGLE_PLAY_URL"
+        googlePlayUrl="https://play.google.com/store/apps/details?id=com.satinder_singh_sall.niramaya&hl=en_IN"
         appStoreUrl="YOUR_APP_STORE_URL"
       />
       <FinalCTA />

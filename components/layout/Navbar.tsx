@@ -7,7 +7,7 @@ import { NAV_ITEMS } from "@/lib/constants";
 import MobileMenu from "./MobileMenu";
 
 const GOOGLE_PLAY_URL =
-  "https://play.google.com/store/apps/details?id=YOUR_PACKAGE_NAME";
+  "https://play.google.com/store/apps/details?id=com.satinder_singh_sall.niramaya&hl=en_IN";
 
 const ADMIN_URL = "https://niramaya-admin-panel.vercel.app";
 
